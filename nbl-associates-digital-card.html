@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Professional audit, assurance, reporting and advisory services from NBL & Associates PLT.">
+  <title>NBL &amp; Associates PLT — Audit, Assurance &amp; Advisory</title>
+  <style>
+    :root{--navy:#0b2447;--blue:#175cd3;--blue-dark:#1147a5;--blue-light:#eaf2ff;--line:#d8e2f1;--muted:#5d6b82;--white:#fff;--surface:#f3f7fc;--green:#22a75a}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--surface);color:var(--navy);font-family:"Aptos","Helvetica Neue","Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased}button,a{font:inherit}
+    .page-shell{min-height:100svh;position:relative;overflow:hidden;display:grid;place-items:center;padding:44px 18px;isolation:isolate;background:linear-gradient(rgba(23,92,211,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(23,92,211,.035) 1px,transparent 1px),var(--surface);background-size:32px 32px}
+    .ambient{position:absolute;z-index:-1;border-radius:50%}.ambient-one{width:440px;height:440px;top:-290px;right:-180px;background:rgba(23,92,211,.12)}.ambient-two{width:360px;height:360px;bottom:-260px;left:-180px;background:rgba(11,36,71,.08)}
+    .profile-card{width:min(100%,620px);overflow:hidden;padding:0 30px 28px;background:var(--white);border:1px solid var(--line);border-radius:18px;box-shadow:0 22px 70px rgba(11,36,71,.12);animation:rise .55s ease-out both}.profile-card:before{content:"";display:block;height:6px;margin:0 -30px 20px;background:linear-gradient(90deg,var(--navy) 0 38%,var(--blue) 38% 100%)}
+    .topbar{display:flex;align-items:center;justify-content:space-between}.brand-mark{min-width:58px;height:42px;padding:0 12px;display:grid;place-items:center;border-radius:6px;background:var(--navy);color:var(--white);font-size:15px;font-weight:800;letter-spacing:.08em}.share-button{min-width:96px;padding:8px 9px 8px 14px;display:flex;align-items:center;justify-content:space-between;gap:10px;border:1px solid var(--line);border-radius:8px;background:var(--white);color:var(--navy);cursor:pointer;font-size:12px;font-weight:700;transition:.2s}.share-button i{width:25px;height:25px;display:grid;place-items:center;border-radius:5px;background:var(--blue-light);color:var(--blue);font-style:normal}.share-button:hover{border-color:var(--blue);background:var(--blue-light)}
+    .profile{margin:16px auto 31px;text-align:center}.avatar{width:104px;height:104px;margin:0 auto 17px;position:relative;display:grid;place-items:center;border:1px solid #b9cae2;border-radius:50%;background:linear-gradient(145deg,#163d71,var(--navy));color:var(--white);box-shadow:0 10px 25px rgba(11,36,71,.2);font-size:25px;font-weight:800;letter-spacing:.08em}.avatar i{position:absolute;right:-2px;bottom:2px;min-width:33px;height:24px;padding:0 6px;display:grid;place-items:center;border:3px solid var(--white);border-radius:7px;background:var(--blue);font-size:8px;font-style:normal;font-weight:800;letter-spacing:.08em}
+    .availability{display:inline-flex;align-items:center;gap:7px;margin:2px 0 12px;padding:5px 10px;border-radius:5px;background:var(--blue-light);color:var(--blue-dark);font-size:10px;font-weight:750;letter-spacing:.07em;text-transform:uppercase}.availability span{width:6px;height:6px;border-radius:50%;background:var(--blue)}h1{max-width:490px;margin:0 auto;font-size:clamp(30px,7vw,45px);line-height:1.08;font-weight:750;letter-spacing:-.04em}.handle{margin:11px 0 13px;color:var(--blue);font-size:10px;font-weight:800;letter-spacing:.18em}.bio{max-width:470px;margin:0 auto;color:var(--muted);font-size:15px;line-height:1.6}
+    .section-heading{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:0 0 12px;padding-bottom:10px;border-bottom:1px solid var(--line)}.section-heading span{font-size:13px;font-weight:800}.section-heading small{color:var(--muted);font-size:10px}.link-list{display:grid;gap:9px}.link-card{min-height:82px;display:grid;grid-template-columns:34px 1fr 42px;align-items:center;gap:11px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--white);color:var(--navy);text-decoration:none;transition:.2s}.link-card:hover,.link-card:focus-visible{transform:translateY(-2px);border-color:#94b8f1;box-shadow:0 10px 25px rgba(23,92,211,.09);outline:none}.link-number{align-self:start;padding-top:3px;color:#8190a8;font-size:9px;font-weight:800}.link-copy{display:flex;flex-direction:column;min-width:0}.link-copy small{margin-bottom:2px;color:var(--blue);font-size:9px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}.link-copy strong{font-size:16px;line-height:1.25;font-weight:750}.link-copy span{margin-top:4px;color:var(--muted);font-size:11px}.link-icon{width:38px;height:38px;display:grid;place-items:center;justify-self:end;border-radius:8px;background:var(--blue-light);color:var(--blue);font-size:12px;font-weight:800;transition:.2s}.link-card:hover .link-icon{background:var(--blue);color:var(--white)}
+    .whatsapp-cta{position:relative;margin:15px 0 0;padding:20px 16px 15px;overflow:hidden;border:1px solid #b8dfc8;border-radius:11px;background:#f0fbf4}.whatsapp-status{position:absolute;top:0;right:18px;display:inline-flex;align-items:center;gap:6px;padding:5px 10px 6px;border-radius:0 0 6px 6px;background:#daf3e4;color:#176b39;font-size:8px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}.status-dot{width:6px;height:6px;border-radius:50%;background:var(--green);animation:pulse 1.8s ease-out infinite}.whatsapp-content{display:grid;grid-template-columns:48px 1fr auto;align-items:center;gap:12px;padding-top:7px}.wa-roundel{position:relative;width:46px;height:46px;display:grid;place-items:center;border-radius:50%;background:var(--green);color:var(--white);font-size:11px;font-weight:800}.wa-roundel i,.floating-roundel i{position:absolute;right:1px;bottom:2px;width:11px;height:11px;border:2px solid #f0fbf4;border-radius:50%;background:var(--white)}.wa-copy{display:flex;flex-direction:column;min-width:0}.wa-copy strong{font-size:15px;line-height:1.2}.wa-copy small{margin-top:4px;color:#4e6f5b;font-size:10px}.wa-button{z-index:1;display:inline-flex;align-items:center;gap:8px;padding:8px 9px 8px 12px;border:0;border-radius:7px;background:var(--navy);color:var(--white);cursor:pointer;font-size:10px;font-weight:750;transition:.2s}.wa-button i{width:23px;height:23px;display:grid;place-items:center;border-radius:5px;background:var(--green);font-style:normal}.wa-button:hover{transform:translateY(-2px);background:var(--blue)}
+    .floating-wa{position:fixed;right:max(18px,env(safe-area-inset-right));bottom:max(18px,env(safe-area-inset-bottom));z-index:20;display:flex;align-items:center;gap:8px;padding:7px 7px 7px 13px;border:1px solid #c7d5e8;border-radius:999px;background:var(--white);color:var(--navy);box-shadow:0 10px 30px rgba(11,36,71,.2);cursor:pointer;animation:float-in .5s .5s ease-out both;transition:.2s}.floating-wa:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(11,36,71,.26)}.floating-label{font-size:10px;font-weight:800;letter-spacing:.05em;text-transform:uppercase}.floating-roundel{position:relative;width:47px;height:47px;display:grid;place-items:center;border-radius:50%;background:var(--green);color:var(--white);font-size:11px;font-weight:800}.floating-roundel i{border-color:var(--green);animation:pulse 1.8s ease-out infinite}
+    footer{padding-top:24px;text-align:center}.firm-values{display:flex;justify-content:center;gap:8px;flex-wrap:wrap}.firm-values span{padding:5px 9px;border:1px solid var(--line);border-radius:5px;color:var(--muted);font-size:9px;font-weight:750;letter-spacing:.07em;text-transform:uppercase}footer p{margin:13px 0 0;color:#78869a;font-size:9px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+    @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(34,167,90,.35)}70%,100%{box-shadow:0 0 0 7px rgba(34,167,90,0)}}@keyframes float-in{from{opacity:0;transform:translateY(14px) scale(.94)}to{opacity:1;transform:none}}
+    @media(max-width:540px){.page-shell{padding:16px 11px 26px;align-items:start}.profile-card{padding:0 15px 22px;border-radius:14px}.profile-card:before{margin:0 -15px 16px}.avatar{width:88px;height:88px;font-size:21px}.section-heading small{display:none}.link-card{grid-template-columns:28px 1fr 38px;padding:11px 10px}.whatsapp-cta{padding:22px 11px 12px}.whatsapp-content{grid-template-columns:44px 1fr;gap:9px}.wa-button{grid-column:1/-1;justify-content:space-between;width:100%}.floating-wa{right:11px;bottom:11px}.floating-roundel{width:45px;height:45px}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+  </style>
+</head>
+<body>
+  <main class="page-shell">
+    <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+    <section class="profile-card" aria-labelledby="profile-name">
+      <header class="topbar"><span class="brand-mark">NBL</span><button class="share-button" id="shareButton" type="button"><span>Share</span><i>↗</i></button></header>
+      <div class="profile">
+        <div class="avatar" aria-hidden="true"><span>NBL</span><i>PLT</i></div>
+        <p class="availability"><span></span> Professional audit services</p>
+        <h1 id="profile-name">NBL &amp; Associates PLT</h1>
+        <p class="handle">AUDIT · ASSURANCE · ADVISORY</p>
+        <p class="bio">Clear, dependable audit and advisory support for businesses that value confidence, compliance and sound decisions.</p>
+      </div>
+      <div class="section-heading"><span>Our expertise</span><small>How we can support your business</small></div>
+      <nav class="link-list" aria-label="Professional services">
+        <a class="link-card" href="#consultation"><span class="link-number">01</span><span class="link-copy"><small>Core service</small><strong>Audit &amp; Assurance</strong><span>Independent, clear and decision-useful reporting</span></span><span class="link-icon">A</span></a>
+        <a class="link-card" href="#consultation"><span class="link-number">02</span><span class="link-copy"><small>Reporting</small><strong>Accounting &amp; Reporting</strong><span>Technical reporting and compliance support</span></span><span class="link-icon">R</span></a>
+        <a class="link-card" href="#consultation"><span class="link-number">03</span><span class="link-copy"><small>Advisory</small><strong>Business Advisory</strong><span>Practical guidance for growing organisations</span></span><span class="link-icon">B</span></a>
+        <a class="link-card" href="#consultation"><span class="link-number">04</span><span class="link-copy"><small>Compliance</small><strong>Tax &amp; Compliance</strong><span>Timely support for statutory obligations</span></span><span class="link-icon">T</span></a>
+      </nav>
+      <aside class="whatsapp-cta" id="consultation">
+        <div class="whatsapp-status"><span class="status-dot"></span> Consultation enquiries open</div>
+        <div class="whatsapp-content"><span class="wa-roundel">WA<i></i></span><span class="wa-copy"><strong>Speak with our audit team</strong><small>Start a confidential WhatsApp enquiry today.</small></span><button class="wa-button whatsapp-trigger" type="button"><span>Enquire now</span><i>↗</i></button></div>
+      </aside>
+      <footer><div class="firm-values"><span>Professional</span><span>Responsive</span><span>Reliable</span></div><p>NBL &amp; Associates PLT · Malaysia</p></footer>
+    </section>
+    <button class="floating-wa whatsapp-trigger" type="button" aria-label="Open WhatsApp chat with NBL & Associates PLT"><span class="floating-label">Enquire now</span><span class="floating-roundel">WA<i></i></span></button>
+  </main>
+  <script>
+    (() => {
+      const phoneNumbers = ["60169811619", "60178778970"];
+      const message = "I saw your digital name card and I'd like to know more about your services.";
+      function nextPhone() {
+        const key = "whatsapp-round-robin-index";
+        try {
+          const saved = localStorage.getItem(key);
+          const index = saved === null ? crypto.getRandomValues(new Uint32Array(1))[0] % phoneNumbers.length : Number(saved) % phoneNumbers.length;
+          localStorage.setItem(key, String((index + 1) % phoneNumbers.length));
+          return phoneNumbers[index];
+        } catch (_) { return phoneNumbers[Math.floor(Math.random() * phoneNumbers.length)]; }
+      }
+      document.querySelectorAll(".whatsapp-trigger").forEach(button => button.addEventListener("click", () => {
+        window.open(`https://wa.me/${nextPhone()}?text=${encodeURIComponent(message)}`, "_blank", "noopener,noreferrer");
+      }));
+      document.getElementById("shareButton").addEventListener("click", async event => {
+        const data = { title: "NBL & Associates PLT", text: "Audit, assurance and advisory services from NBL & Associates PLT.", url: location.href };
+        if (navigator.share) { try { await navigator.share(data); } catch (_) {} return; }
+        try { await navigator.clipboard.writeText(location.href); event.currentTarget.querySelector("span").textContent = "Copied"; setTimeout(() => event.currentTarget.querySelector("span").textContent = "Share", 1800); } catch (_) {}
+      });
+    })();
+  </script>
+</body>
+</html>
